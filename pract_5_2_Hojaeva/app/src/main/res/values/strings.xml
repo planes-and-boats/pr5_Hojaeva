@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Продуктовый магазин</string>
+
+    <string name="list_title">Продуктовый магазин</string>
+    <string name="list_bottom_text">Свежие продукты каждый день</string>
+    <string name="theme_light">Светлая тема</string>
+    <string name="theme_dark">Темная тема</string>
+    <string name="label_article">Артикул: %1$s</string>
+    <string name="label_price">Цена: %1$s ₽</string>
+
+    <string name="detail_title">О товаре</string>
+    <string name="btn_back">Назад</string>
+    <string name="product_not_found">Товар не найден</string>
+    <string name="label_weight">Вес/Объем: %1$s</string>
+    <string name="btn_call_support">Позвонить в поддержку</string>
+</resources>
